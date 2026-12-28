@@ -1,5 +1,6 @@
 // TODO: Keep updating this when a new Wrapped is introduced
 export const WrappedPlaylists: Record<string, string> = {
+  '2026': 'https://open.spotify.com/playlist/5YiIvhvHnNeE2kvS0VOLPQ?si=2aad2ee4450e4cc5',
   '2025': 'https://open.spotify.com/playlist/44HBwXMZUgaOg7WB9ZQSFh?si=1afd335ce2f74843',
   '2024': 'https://open.spotify.com/playlist/4WRe2CQNrwgm7NBuQA6E2c?si=5c88204f54854f25',
   '2023': 'https://open.spotify.com/playlist/2K2PooD4KF4BwChBDOHzZX?si=fa3e8894c3ad4b78',
